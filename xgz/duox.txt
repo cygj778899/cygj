@@ -1,0 +1,344 @@
+{
+  "urls": [
+    {
+      "name": "凯速小果子",
+      "url": "http://d.kstore.dev/download/8303/xgz/小果子.json"
+    },
+    {
+      "url": "https://raw.giteeusercontent.com/cygj888/cygj/raw/master/cygj/py.txt",
+      "name": "自用gitpy"
+    },
+    {
+      "name": "自建xiaomi",
+      "url": "https://d.kstore.dev/download/9324/xm.json"
+    },
+    {
+      "url": "https://www.kkkkmmmm.com/wj/234022/2025/11/19/869af58c061ccf32a6b728d1ea9f6859.jpg",
+      "name": "酷美自建fx图"
+    },
+    {
+      "url": "https://18006.kstore.space/fish.json",
+      "name": "🚀fish线路"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/keluo8824-cell/tvbox/refs/heads/main/yang.json",
+      "name": "🚀机缘巧盒"
+    },
+    {
+      "name": "小米",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
+    },
+    {
+      "url": "https://kong88.dpdns.org/4k.json",
+      "name": "🚀免扫4k"
+    },
+    {
+      "url": "https://fastlink.cokey.xyz/f/24v8I5/KUMIAO.txt",
+      "name": "🚀酷喵4k线路"
+    },
+    {
+      "name": "kumiao2.4",
+      "url": "https://pan.szfx.top/text.php?hash=e388a79506a0202d44282b1843e7e2c4&pwd=kumiao"
+    },
+    {
+      "url": "http://150.158.52.248/tgyg/bbm.json",
+      "name": "🚀微风"
+    },
+    {
+      "url": "http://117.72.120.174/tvbox/mynz.json",
+      "name": "🚀觅影app"
+    },
+    {
+      "url": "https://tvbox.catvod.com/catvod.json",
+      "name": "正catvod线路"
+    },
+    {
+      "url": "https://d.kstore.dev/download/9324/tvboxqq/%E5%B0%8F%E7%B1%B3/api.json",
+      "name": "🚀小米凯本地自改"
+    },
+    {
+      "name": "堡盒影视",
+      "url": "https://3043.kstore.space/bhvip/bh/bhkj.json"
+    },
+    {
+      "url": "https://8815.kstore.vip/tvbox/wmz",
+      "name": "🚀九月接口"
+    },
+    {
+      "name": "蝴蝶影视",
+      "url": "http://jk.html-5.me//i/蝴蝶影视.txt"
+    },
+    {
+      "url": "https://jikefuye.cn/tvbox.json",
+      "name": "🚀极客"
+    },
+    {
+      "url": "http://tvbox.王二小放牛娃.top",
+      "name": "🚀多多┃王二小线路"
+    },
+    {
+      "url": "https://xpb.mhfs.eu.org/ZJ/XPB/api.json",
+      "name": "🚀哈哈4kxbpq集合"
+    },
+    {
+      "name": "蓝色影视",
+      "url": "https://d.kstore.dev/download/4684/hgrc.json"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/keluo8824-cell/tvbox/refs/heads/main/yw.json",
+      "name": "🚀勇往影视"
+    },
+    {
+      "name": "🚀合并735线路",
+      "url": "https://wp.kayyw.com/f/xpvDFY/%E5%90%88%E5%B9%B6735%E4%B8%AA%E7%BA%BF%E8%B7%AF.json"
+    },
+    {
+      "name": "夜猫子少儿",
+      "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer"
+    },
+    {
+      "url": "https://17264.kstore.space/哈基米.png",
+      "name": "🚀哈基米"
+    },
+    {
+      "url": "https://play.iptv365.org/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/api.json",
+      "name": "🚀短剧频道"
+    },
+    {
+      "name": "初忆",
+      "url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master"
+    },
+    {
+      "url": "http://lg.cmvip.cn/output/api.json",
+      "name": "🚀龙哥"
+    },
+    {
+      "name": "easy接口",
+      "url": "https://15318.kstore.space/easytv.jpg"
+    },
+    {
+      "name": "林中接口",
+      "url": "https://8815.kstore.vip/tvbox/wmz"
+    },
+    {
+      "url": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/vip",
+      "name": "🚀lutao"
+    },
+    {
+      "url": "http://xhztv.top/dc/神仙/api.json",
+      "name": "🚀神仙"
+    },
+    {
+      "url": "http://smyyyry.vipkbt.fun/ganjin.json",
+      "name": "🚀澜露-神马影线🚀"
+    },
+    {
+      "url": "http://宝盒接口.top",
+      "name": "🚀澜露-宝盒接口🚀"
+    },
+    {
+      "url": "https://11405.kstore.space/xiaye/qk4k.json",
+      "name": "夏夜4k"
+    },
+    {
+      "url": "https://yc.wya6.cn/wykj.php",
+      "name": "裤佬无意云"
+    },
+    {
+      "url": "https://11405.kstore.space/xiaye/1080.json",
+      "name": "夏夜高清"
+    },
+    {
+      "name": "凯昊缝合",
+      "url": "https://9324.kstore.space/kxwm/666.json"
+    },
+    {
+      "name": "自用tv",
+      "url": "https://raw.giteeusercontent.com/sunyeen/tv/raw/master/TV.json"
+    },
+    {
+      "name": "61pw",
+      "url": "https://cdn.45678888.xyz/6i.pw.png"
+    },
+    {
+      "name": "潇洒在线",
+      "url": "https://9877.kstore.space/sun.json"
+    },
+    {
+      "name": "未知py大牛",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/waynfifdwj.json"
+    },
+    {
+      "url": "https://9877.kstore.space/ONE/one.json",
+      "name": "🚀one"
+    },
+    {
+      "name": "听雨楼",
+      "url": "https://8815.kstore.vip/tvbox/Absurd.json"
+    },
+    {
+      "name": "kxwm德相对",
+      "url": "https://codeberg.org/fly888999/zy/raw/branch/main/kxwm/api.json"
+    },
+    {
+      "name": "龙哥聚合",
+      "url": "https://raw.giteeusercontent.com/LG_Pro/config/raw/master/%E8%81%9A%E5%90%88/api.json"
+    },
+    {
+      "name": "短剧接口",
+      "url": "http://74.120.175.78/JK/XYQTVBox/dj.json"
+    },
+    {
+      "name": "4kapp",
+      "url": "https://9877.kstore.space/AnotherD/api.json"
+    },
+    {
+      "name": "琉芸",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/LIUJEI/TB/master/YS.jpg"
+    },
+    {
+      "name": "自用xbpq",
+      "url": "https://d.kstore.dev/download/9324/XBPQ/XBPQ.json"
+    },
+    {
+      "name": "天天开心线",
+      "url": "https://play.iptv365.org/天天开心/api.json"
+    },
+    {
+      "name": "李根大佬",
+      "url": "http://dodo.3d.tc/i/86813398.png"
+    },
+    {
+      "name": "🚀摸鱼大佬",
+      "url": "http://fish.y456y.com"
+    },
+    {
+      "name": "🚀mysc自用大佬",
+      "url": "https://raw.giteeusercontent.com/sunyeen/tv/raw/master/mysc.json"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://tv.菜妮丝.top"
+    },
+    {
+      "name": "学习德",
+      "url": "https://codeberg.org/fly888999/zy/raw/branch/main/%E5%AD%A6%E4%B9%A0/api.json"
+    },
+    {
+      "name": "无梦坚果",
+      "url": "https://675677715%40qq.com:aatx4w9y9mx7pwrj@dav.jianguoyun.com/dav/fly/无梦.txt"
+    },
+    {
+      "name": "feimao",
+      "url": "http://hello.肥猫.net"
+    },
+    {
+      "name": "肥猫备",
+      "url": "http://feimao.pro"
+    },
+    {
+      "name": "刺桐自营",
+      "url": "https://www.cttv.vip/ys/json/ctys.json"
+    },
+    {
+      "name": "真心",
+      "url": "https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json"
+    },
+    {
+      "name": "爱tv",
+      "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json"
+    },
+    {
+      "name": "🐔茄子库",
+      "url": "https://700sjro44343.vicp.fun/eggp/qiezi/tv.php"
+    },
+    {
+      "name": "饭硬硬",
+      "url": "http://fty.xxooo.cf/tv"
+    },
+    {
+      "name": "白嫖4k",
+      "url": "https://jihulab.com/Smdy-OvO/online/-/raw/main/白嫖4K.json"
+    },
+    {
+      "name": "稳定4k",
+      "url": "http://v-dragon.com.hk/4k/"
+    },
+    {
+      "name": "🐅小脑斧",
+      "url": "http://cnmb.cc.cd/jk/xnf.json"
+    },
+    {
+      "name": "🐔集多VOX",
+      "url": "http://rihou.cc:88/demo.php"
+    },
+    {
+      "name": "嗷名",
+      "url": "http://itv666.cc/aowu/config.webp"
+    },
+    {
+      "name": "🐔嗷名",
+      "url": "http://150.158.80.181:5678/"
+    },
+    {
+      "name": "道观",
+      "url": "http://kv.netsite.cc/tv.json"
+    },
+    {
+      "name": "青檬影视",
+      "url": "https://11293.kstore.space/%E8%A5%BF%E6%9F%9Ays.json"
+    },
+    {
+      "name": "坚果小果子",
+      "url": "https://675677715%40qq.com:aatx4w9y9mx7pwrj@dav.jianguoyun.com/dav/fly/xgz.txt"
+    },
+    {
+      "name": "自建吾爱19",
+      "url": "https://fly888999%40chacuo.net:dIHYKNvI1L22MdxP3QGHkf83KGp7Dzhc@www.wuaipan.com/dav/19.txt"
+    },
+    {
+      "name": "小虎斑",
+      "url": "http://hb.小虎斑.site:25252/仅供测试"
+    },
+    {
+      "name": "道长",
+      "url": "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json"
+    },
+    {
+      "name": "香雅晴",
+      "url": "https://raw.gitmirror.com/gaotianliuyun/gao/master/XYQ.json"
+    },
+    {
+      "name": "新三代王小二",
+      "url": "http://new.王二小放牛娃.top"
+    },
+    {
+      "name": "俊佬",
+      "url": "http://home.jundie.top:81/top98.json"
+    },
+    {
+      "name": "ftynot",
+      "url": "https://notabug.org/fly888999/test/raw/370c9bc6ce0b2c34989db3d9c9d4780547640968/fty/api.json"
+    },
+    {
+      "name": "霜辉月明",
+      "url": "https://ghproxy.com/https://raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json"
+    },
+    {
+      "name": "珈珈盘小苹果源",
+      "url": "https://wp.kayyw.com/f/4PMrU7/%E5%B0%8F%E8%8B%B9%E6%9E%9C%E6%BA%90.txt"
+    },
+    {
+      "name": "影迷线路",
+      "url": "https://jihulab.com/clear1/yingmi/-/raw/main/xh.txt"
+    },
+    {
+      "name": "天神",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/天神IY.png"
+    },
+    {
+      "name": "王子多情",
+      "url": "http://wangziduoqing.com/yuan/vip.json"
+    }
+  ]
+}
